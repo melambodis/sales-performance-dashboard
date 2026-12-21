@@ -1,0 +1,29 @@
+{
+  "name": "Sales Ops Dashboard",
+  "dataColors": ["#1F6FB2", "#12A08C", "#E8A33D", "#D64545", "#6C7AE0", "#8FA3B8", "#2E7D6B", "#B5651D"],
+  "background": "#FFFFFF",
+  "foreground": "#1D2B3A",
+  "tableAccent": "#1F6FB2",
+  "good": "#1E8E5A",
+  "bad": "#D64545",
+  "neutral": "#8FA3B8",
+  "maximum": "#1F6FB2",
+  "center": "#E8EEF5",
+  "minimum": "#D64545",
+  "textClasses": {
+    "callout": {"fontSize": 26, "fontFace": "Segoe UI Semibold", "color": "#1D2B3A"},
+    "title": {"fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1D2B3A"},
+    "header": {"fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#1D2B3A"},
+    "label": {"fontSize": 10, "fontFace": "Segoe UI", "color": "#5B6B7B"}
+  },
+  "visualStyles": {
+    "*": {"*": {
+      "border": [{"show": true, "color": {"solid": {"color": "#E3E8EE"}}, "radius": 8}],
+      "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}}],
+      "dropShadow": [{"show": false}],
+      "title": [{"show": true, "fontColor": {"solid": {"color": "#1D2B3A"}}, "fontSize": 12}]
+    }},
+    "page": {"*": {"background": [{"color": {"solid": {"color": "#F3F5F8"}}, "transparency": 0}]}},
+    "slicer": {"*": {"items": [{"fontColor": {"solid": {"color": "#1D2B3A"}}}]}}
+  }
+}
